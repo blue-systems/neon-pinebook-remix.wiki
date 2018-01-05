@@ -24,16 +24,22 @@ https://github.com/shadeslayer/xf86-video-armsoc
 
 ## Resources:
  
-## Boot charts:
+### Boot charts:
 
 Bootcharts require a custom kernel. Ping dave if you want it.
-
 ------
 
 App timing:
 https://github.com/davidedmundson/tinytimer
 
 This app times from a process launch to a window appearing.
+
+### Literature:
+To get an overview of kernel development in relation to modules and drivers:
+* start with [Robert Love - Linux Kernel Development](https://doc.lagout.org/operating%20system%20/linux/Linux%20Kernel%20Development%2C%203rd%20Edition.pdf), chapters 2 and 17
+* afterwards read the beginning of [Jonathan Corbet - Linux Device Drivers](https://free-electrons.com/doc/books/ldd3.pdf) and take it as a reference book for later on.
+
+There is also [Sreekrishnan Venkateswaran - Essential Linux Device Drivers](http://index-of.es/OS/Essential%20Linux%20Device%20Drivers.pdf), which seems to be quite comprehensive and [Greg Kroah-Hartman - Linux Kernel in a Nutshell](https://free-electrons.com/doc/books/lkn.pdf), which I can not recommend.
 
 ## Flashing to eMMC
 * Flash image to microsd card as usual
