@@ -1,5 +1,5 @@
 ## New DRM and Wayland drivers
-Around Christmas there two packages were added to the [Pine64 Wiki Mali Driver page](http://wiki.pine64.org/index.php/Mali_Driver#Wayland_MALI_Driver).
+Around Christmas two packages were added to the [Pine64 Wiki Mali Driver page](http://wiki.pine64.org/index.php/Mali_Driver#Wayland_MALI_Driver).
 
 The first one `mali400-r6p2-01rel0-km-003.tar.7z`
 * contains a kernel module providing a DRM driver,
@@ -36,7 +36,7 @@ This app times from a process launch to a window appearing.
 
 ### Literature:
 To get an overview of kernel development in relation to modules and drivers:
-* start with [Robert Love - Linux Kernel Development](https://doc.lagout.org/operating%20system%20/linux/Linux%20Kernel%20Development%2C%203rd%20Edition.pdf), chapters 2 and 17
+* start with [Robert Love - Linux Kernel Development](https://doc.lagout.org/operating%20system%20/linux/Linux%20Kernel%20Development%2C%203rd%20Edition.pdf), chapters 2 and 17,
 * afterwards read the beginning of [Jonathan Corbet - Linux Device Drivers](https://free-electrons.com/doc/books/ldd3.pdf) and take it as a reference book for later on.
 
 There is also [Sreekrishnan Venkateswaran - Essential Linux Device Drivers](http://index-of.es/OS/Essential%20Linux%20Device%20Drivers.pdf), which seems to be quite comprehensive and [Greg Kroah-Hartman - Linux Kernel in a Nutshell](https://free-electrons.com/doc/books/lkn.pdf), which I can not recommend.
