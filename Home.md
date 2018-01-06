@@ -1,14 +1,15 @@
 ## New DRM and Wayland drivers
 Around Christmas two packages were added to the [Pine64 Wiki Mali Driver page](http://wiki.pine64.org/index.php/Mali_Driver#Wayland_MALI_Driver).
 
-The first one `mali400-r6p2-01rel0-km-003.tar.7z`
-* contains a kernel module providing a DRM driver,
-* includes precompiled mali.ko file in the source code,
-* recompiling with our current kernel was unsuccessful because includes are missing.
+The first one `mali400-r6p2-01rel0-km-003.tar.7z`:
+* contains a kernel module providing a DRM driver
+* a merged tree can be found here: https://github.com/subdiff/linux-pine64
+* compiling works fine, should work together with:
 
-The second one `mali400-r6p2-01rel0-um009-wayland.tar.bz2`
+the second one `mali400-r6p2-01rel0-um009-wayland.tar.bz2`:
 * contains libEGL, libGLES, **libgbm**, **libwayland-egl** and libMali blobs,
-* does not seem to work when directly replacing the current blobs in `/usr/lib/aarch64-linux-gnu/mali-egl`.
+
+But currently it does not work when directly replacing the current blobs in `/usr/lib/aarch64-linux-gnu/mali-egl` and the compiled kernel module in `/lib/modules/3.10.105-bsp-1.2/kernel/extramodules`: in SDDM the mouse cursor is visible, but everything else stays black. Yet switching to another VT works and shows that the correct kernel module is loaded.
 
 ## Building ISOs
 
