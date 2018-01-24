@@ -52,3 +52,18 @@ sudo dd if=/dev/mmcblk0 of=/dev/mmcblk1 bs=4M status=progress
 * Remove microsd card
 * Power on machine
 * Run installer as usual
+
+## Pine64
+
+A Pinebook image is usable on a Pine64+ (2GB) board as well. This
+is a possibly-easier-to-get hardware platform for testing the images.
+The entire Linux stack is the same, but U-Boot must be replaced.
+
+ - dd the pinebook image onto SD card
+ - get [pine64 uboot](bin/uboot-pine64.img) (1015kb)
+ - `dd if=uboot-pine64.img of=<device> bs=1k conv=notrunc,sync seek=8`
+
+This writes blocks 8..1023 (which covers the SPL and U-Boot) with
+a blocks obtained from an openSUSE image, tested with the Neon
+pinebook images from December and January.
+
