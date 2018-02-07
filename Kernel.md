@@ -18,8 +18,8 @@ From the developer x86 machine:
 * Step 5, clone sunxi-mali from https://github.com/mripard/sunxi-mali
 * Step 6, export KDIR=/path/to/kernel/source
 * Step 7, ./build.sh -r r6p2 -b
-** At this point you will have a mali.ko
-** Put that onto your microsd card at the right position
-** Use find to figure out where to put it in /lib/modules
+   * At this point you will have a mali.ko
+   * Put that onto your microsd card at the right position
+   * Use find to figure out where to put it in /lib/modules
 * Step 8, download http://files.pine64.org/doc/MALI/mali400-r6p2-01rel0-um009-wayland.tar.bz2
 * Step 9, copy libmali to /usr/lib/arch-triplet/mali-egl
