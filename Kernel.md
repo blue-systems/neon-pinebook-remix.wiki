@@ -13,7 +13,7 @@ The default mainline kernel on that image has a too old version of the r6p2 driv
 From the developer x86 machine:
 * So, step 1, clone kernel source from https://github.com/anarsoul/linux-2.6
 * Step 2, wget the config https://raw.githubusercontent.com/anarsoul/PKGBUILDs/master/core/linux-pine64/config and put it into .config inside the source
-* Step 3, export ARCH=arm64 and the cross compile variable
+* Step 3, export ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu-
 * Step 4, make modules_prepare
 * Step 5, clone sunxi-mali from https://github.com/mripard/sunxi-mali
 * Step 6, export KDIR=/path/to/kernel/source
