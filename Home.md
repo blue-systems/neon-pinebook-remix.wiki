@@ -67,3 +67,5 @@ This writes blocks 8..1023 (which covers the SPL and U-Boot) with
 a blocks obtained from an openSUSE image, tested with the Neon
 pinebook images from December and January.
 
+## Debugging
+On ARM install `libc6-dbg` for better backtraces.
