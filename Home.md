@@ -69,3 +69,14 @@ pinebook images from December and January.
 
 ## Debugging
 On ARM install `libc6-dbg` for better backtraces.
+
+# Wayland
+Configuration files:
+
+.config/kwinrc
+[Compositing]
+GLPreferBufferSwap=p
+
+.config/kdeglobals
+[QtQuickRendererSettings]
+ForceGlCoreProfile=true
